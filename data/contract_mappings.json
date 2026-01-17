@@ -1,0 +1,149 @@
+{
+  "mappings": [
+    {
+      "name": "2028 Republican Presidential Nomination",
+      "predictit_market_id": 8152,
+      "polymarket_slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
+      "contracts": [
+        {"predictit_name": "JD Vance", "polymarket_outcome": "J.D. Vance"}
+      ]
+    },
+    {
+      "name": "2028 Republican Presidential Nomination - Marco Rubio",
+      "predictit_market_id": 8152,
+      "polymarket_slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
+      "contracts": [
+        {"predictit_name": "Marco Rubio", "polymarket_outcome": "Marco Rubio"}
+      ]
+    },
+    {
+      "name": "2028 Republican Presidential Nomination - Donald Trump",
+      "predictit_market_id": 8152,
+      "polymarket_slug": "will-donald-trump-win-the-2028-republican-presidential-nomination",
+      "contracts": [
+        {"predictit_name": "Donald Trump", "polymarket_outcome": "Donald Trump"}
+      ]
+    },
+    {
+      "name": "2028 Republican Presidential Nomination - Ron DeSantis",
+      "predictit_market_id": 8152,
+      "polymarket_slug": "will-ron-desantis-win-the-2028-republican-presidential-nomination",
+      "contracts": [
+        {"predictit_name": "Ron DeSantis", "polymarket_outcome": "Ron DeSantis"}
+      ]
+    },
+    {
+      "name": "2028 Republican Presidential Nomination - Ted Cruz",
+      "predictit_market_id": 8152,
+      "polymarket_slug": "will-ted-cruz-win-the-2028-republican-presidential-nomination",
+      "contracts": [
+        {"predictit_name": "Ted Cruz", "polymarket_outcome": "Ted Cruz"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - Gavin Newsom",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+      "contracts": [
+        {"predictit_name": "Gavin Newsom", "polymarket_outcome": "Gavin Newsom"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - AOC",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+      "contracts": [
+        {"predictit_name": "A. Ocasio-Cortez", "polymarket_outcome": "Alexandria Ocasio-Cortez"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - Kamala Harris",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641",
+      "contracts": [
+        {"predictit_name": "Kamala Harris", "polymarket_outcome": "Kamala Harris"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - Josh Shapiro",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
+      "contracts": [
+        {"predictit_name": "Josh Shapiro", "polymarket_outcome": "Josh Shapiro"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - JB Pritzker",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-jb-pritzker-win-the-2028-democratic-presidential-nomination-288",
+      "contracts": [
+        {"predictit_name": "JB Pritzker", "polymarket_outcome": "J.B. Pritzker"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - Gretchen Whitmer",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676",
+      "contracts": [
+        {"predictit_name": "Gretchen Whitmer", "polymarket_outcome": "Gretchen Whitmer"}
+      ]
+    },
+    {
+      "name": "2028 Democratic Presidential Nomination - Pete Buttigieg",
+      "predictit_market_id": 8153,
+      "polymarket_slug": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+      "contracts": [
+        {"predictit_name": "Pete Buttigieg", "polymarket_outcome": "Pete Buttigieg"}
+      ]
+    },
+    {
+      "name": "2028 Presidential Election - Republican",
+      "predictit_market_id": 8181,
+      "polymarket_slug": "will-the-republicans-win-the-2028-us-presidential-election",
+      "contracts": [
+        {"predictit_name": "Republican", "polymarket_outcome": "Republican"}
+      ]
+    },
+    {
+      "name": "2028 Presidential Election - Democratic",
+      "predictit_market_id": 8181,
+      "polymarket_slug": "will-the-democrats-win-the-2028-us-presidential-election",
+      "contracts": [
+        {"predictit_name": "Democratic", "polymarket_outcome": "Democratic"}
+      ]
+    },
+    {
+      "name": "2026 Texas Republican Senate Primary - Ken Paxton",
+      "predictit_market_id": 8165,
+      "polymarket_slug": "will-ken-paxton-win-the-2026-republican-prima",
+      "contracts": [
+        {"predictit_name": "Ken Paxton", "polymarket_outcome": "Ken Paxton"}
+      ]
+    },
+    {
+      "name": "2026 Texas Republican Senate Primary - John Cornyn",
+      "predictit_market_id": 8165,
+      "polymarket_slug": "will-john-cornyn-win-the-2026-republican-prim",
+      "contracts": [
+        {"predictit_name": "John Cornyn", "polymarket_outcome": "John Cornyn"}
+      ]
+    },
+    {
+      "name": "2026 Senate Control - Republican",
+      "predictit_market_id": 8155,
+      "polymarket_slug": "will-the-republican-party-control-the-senate-",
+      "contracts": [
+        {"predictit_name": "Republican", "polymarket_outcome": "Republican"}
+      ]
+    }
+  ],
+  "nickname_mappings": {
+    "AOC": "Alexandria Ocasio-Cortez",
+    "A. Ocasio-Cortez": "Alexandria Ocasio-Cortez",
+    "MTG": "Marjorie Taylor Greene",
+    "RFK": "Robert F. Kennedy Jr.",
+    "RFK Jr.": "Robert F. Kennedy Jr.",
+    "JD Vance": "J.D. Vance",
+    "JB Pritzker": "J.B. Pritzker"
+  }
+}

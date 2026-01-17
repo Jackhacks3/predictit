@@ -1,0 +1,89 @@
+version: '3.8'
+
+services:
+  # Main arbitrage scanner - runs continuously with hourly scans
+  arbitrage-scanner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: predictit-arbitrage
+    restart: unless-stopped
+
+    # Mount data directory for persistent mappings
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+
+    # Load environment from .env file
+    env_file:
+      - .env
+
+    # Environment variables (override .env if needed)
+    environment:
+      # Scan thresholds
+      - MIN_SPREAD_PCT=${MIN_SPREAD_PCT:-20.0}
+      - MIN_EV_PCT=${MIN_EV_PCT:-5.0}
+      # Monitor interval: 3600s = 1 hour (optimal for cloud hosting)
+      - SCAN_INTERVAL=${SCAN_INTERVAL:-3600}
+      # Telegram notifications
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID:-}
+      # Optional webhook
+      - ALERT_WEBHOOK_URL=${ALERT_WEBHOOK_URL:-}
+      # Health check port
+      - HEALTH_PORT=8080
+
+    # Expose health check port
+    ports:
+      - "8080:8080"
+
+    # Run monitor with hourly scans
+    command: python monitor.py --interval ${SCAN_INTERVAL:-3600}
+
+    # Health check for container orchestration
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 5m
+      timeout: 30s
+      retries: 3
+      start_period: 60s
+
+    # Resource limits for cloud hosting
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+
+  # One-time scan (run with: docker-compose --profile scan up)
+  scan-once:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: predictit-scan
+    profiles:
+      - scan
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    env_file:
+      - .env
+    environment:
+      - MIN_SPREAD_PCT=5.0
+      - MIN_EV_PCT=2.0
+    command: python main.py --min-spread 5.0 --min-ev 2.0 --all --notify
+
+  # System tests (run with: docker-compose --profile test up)
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: predictit-test
+    profiles:
+      - test
+    volumes:
+      - ./data:/app/data
+    command: python test_system.py

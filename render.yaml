@@ -1,0 +1,39 @@
+# Render.com Blueprint for PredictIt Arbitrage Scanner
+# Deploy: https://render.com/docs/blueprint-spec
+
+services:
+  - type: worker
+    name: predictit-arbitrage
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: oregon
+    plan: starter  # $7/month - sufficient for hourly scans
+
+    # Environment variables (set these in Render dashboard)
+    envVars:
+      - key: SCAN_INTERVAL
+        value: "3600"  # Hourly scans
+      - key: MIN_SPREAD_PCT
+        value: "20.0"
+      - key: MIN_EV_PCT
+        value: "5.0"
+      - key: HEALTH_PORT
+        value: "8080"
+      # Set these secrets in the Render dashboard:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false  # Must be set manually in dashboard
+      - key: TELEGRAM_CHAT_ID
+        sync: false  # Must be set manually in dashboard
+
+    # Health check endpoint
+    healthCheckPath: /health
+
+    # Auto-deploy on push to main branch
+    autoDeploy: true
+
+# Alternative: Use a background worker without web endpoint
+# services:
+#   - type: background_worker
+#     name: predictit-arbitrage-worker
+#     runtime: docker
+#     plan: starter
