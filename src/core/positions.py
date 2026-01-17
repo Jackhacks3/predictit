@@ -147,7 +147,7 @@ class PositionTracker:
         self.positions_file = self.data_dir / "positions.json"
         self._positions: dict[str, Position] = {}
 
-        # Try to use database if requested
+        # Try to use database if requested (optional - JSON fallback works fine)
         self._db_store = None
         if use_database:
             try:
@@ -155,9 +155,9 @@ class PositionTracker:
                 self._db_store = get_database_store()
                 if not self._db_store.is_available:
                     self._db_store = None
-                    print("Database not configured, using JSON file storage")
+                    # Silently fall back to JSON - database is optional
             except ImportError:
-                print("Database module not available, using JSON file storage")
+                pass  # Database module not available, use JSON storage
 
         self._load_positions()
 

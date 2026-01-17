@@ -187,8 +187,7 @@ class DatabasePositionStore:
     def __init__(self):
         """Initialize and ensure tables exist."""
         self._initialized = init_database()
-        if not self._initialized:
-            print("Warning: Database not configured, positions will not be persisted to DB")
+        # Database is optional - JSON fallback works fine for cloud deployment
 
     @property
     def is_available(self) -> bool:
